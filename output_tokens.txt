@@ -1,0 +1,40 @@
+int -> Keyword
+main -> Identifier
+( -> Separator
+) -> Separator
+{ -> Separator
+int -> Keyword
+x -> Identifier
+, -> Separator
+y -> Identifier
+; -> Separator
+// This is a single-line comment -> Comment
+if -> Keyword
+( -> Separator
+x -> Identifier
+== -> Operator
+42 -> Number
+) -> Separator
+{ -> Separator
+/* This is
+           a block
+           comment */ -> Comment
+x -> Identifier
+= -> Operator
+x -> Identifier
+- -> Operator
+3 -> Number
+; -> Separator
+} -> Separator
+else -> Keyword
+{ -> Separator
+y -> Identifier
+= -> Operator
+3.1 -> Number
+; -> Separator
+// Another comment -> Comment
+} -> Separator
+return -> Keyword
+0 -> Number
+; -> Separator
+ -> Unknown token (lexical error)
